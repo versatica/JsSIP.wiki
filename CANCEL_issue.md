@@ -1,5 +1,3 @@
-# CANCEL issue
-
 Related to #385.
 
 Confirmed that CANCEL does not work once the INVITE has been rejected with 407 (so a second INVITE with credentials is generated). If 100/180 is received and `session.terminate()` is called, CANCEL is not sent.
